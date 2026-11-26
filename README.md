@@ -2,7 +2,7 @@
 
 Live storefront and build log for **Aninweze Chinaza**, showcasing lightweight HTML/CSS/JS code starters and ready-to-import Make & Pipedream automation blueprints.
 
-🔗 **Live Site:** `https://pages.dev` *(update with your exact Cloudflare Pages URL once deployed)*
+🔗 **Live Site:** `https://chinaza-build.pages.dev/` 
 
 ---
 
@@ -31,5 +31,5 @@ my-portfolio/
 ---
 
 ## Links
-* **GitHub Profile:** [://github.com](https://://github.com/Aninweze-Chinaza)
+* **GitHub Profile:** [github.com](https://://github.com/Aninweze-Chinaza)
 * **Selar Storefront:** [selar.com](https://selar.com/m/chinazaaninweze)
