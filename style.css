@@ -344,6 +344,37 @@ margin-top: 22px;
 padding-top: 16px;
 border-top: 1px solid #23232B;
 }
+.project-links {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.link-demo,
+.link-buy {
+    font-family: "Courier New", Courier, monospace;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.link-demo {
+    color: #A1A1AA;
+}
+
+.link-demo:hover {
+    color: #F5F5F5;
+}
+
+.link-buy {
+    color: #A3E635;
+}
+
+.link-buy:hover {
+    text-decoration: underline;
+}
+
 
 .file-spec {
 font-family: "Courier New", Courier, monospace;
