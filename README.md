@@ -28,11 +28,6 @@ A browser-based invoice tool for freelancers to itemize services, calculate tota
 - [Live Demo](https://pdf-invoice-generator-cju.pages.dev/)
 - [Get Source Code](https://selar.com/7926asn661)
 
-**2. Lead Cleaner & Google Sheets Router**
-
-A Make.com automation that receives incoming leads, cleans their details, adds them to Google Sheets, and sends Gmail notifications.
-
-- [Get Automation Blueprint](https://selar.com/0e66662y96)
 
 ## Technology & Approach
 
@@ -60,6 +55,20 @@ chinaza.build/
 ├── script.js    # Mobile navigation, footer year and email copy
 └── README.md    # Project documentation
 ```
+**2. Lead Cleaner & Google Sheets Router**
+
+A Make.com automation that receives incoming leads, cleans their details, adds them to Google Sheets, and sends Gmail notifications.
+
+- [Get Automation Blueprint](https://selar.com/0e66662y96)
+
+**3. Sub-Second Link-in-Bio Starter**
+
+A responsive, mobile-first profile landing page built with HTML, CSS and vanilla JavaScript. It includes editable profile details, customizable links, and a dark/light theme toggle with saved preferences.
+
+- [Live Demo](https://sub-second-link-in-bio.pages.dev/)
+- [Get Source Code](https://selar.com/39gx79e85n)
+
+
 
 ## Run Locally
 
